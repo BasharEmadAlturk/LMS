@@ -1,0 +1,23 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* لتوسيط كل العناصر أفقياً */
+  text-align: center; /* لتوسيط النصوص */
+  padding: 2rem;
+}
+
+.hero {
+  margin-bottom: 3rem;
+}
+
+.courses-section {
+  width: 100%;
+  max-width: 1000px; /* تحدد عرض المحتوى */
+}
+
+.courses-grid {
+  display: flex;
+  justify-content: center; /* لتوسيط الكروت أفقياً */
+  flex-wrap: wrap; /* تسمح بتقسيم الكروت على عدة صفوف */
+  gap: 2rem; /* مسافة بين الكروت */
+}

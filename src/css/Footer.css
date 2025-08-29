@@ -1,0 +1,24 @@
+.footer {
+  background-color: #111827; /* داكن */
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.social-links {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: #fbbf24; /* أصفر */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
